@@ -1,1 +1,2 @@
-"dvc[gdrive]>=3,<4", "pandas"
+"dvc[gdrive]>=3,<4"
+"pandas"
